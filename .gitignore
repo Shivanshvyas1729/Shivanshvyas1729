@@ -1,0 +1,6 @@
+# Local reference material; not part of the public profile repo
+/data-guru0-main/
+
+# Workspace-specific agent tooling
+/.agents/
+/skills-lock.json
